@@ -1,0 +1,147 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }body{
+  background:#0f172a;
+  color:white;
+  line-height:1.6;
+}
+
+header{
+  background:#111827;
+  padding:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+}
+
+header h1{
+  color:#38bdf8;
+}
+
+nav a{
+  color:white;
+  margin-left:15px;
+  text-decoration:none;
+}
+
+nav a:hover{
+  color:#38bdf8;
+}
+
+.hero{
+  text-align:center;
+  padding:80px 20px;
+  background:linear-gradient(to right,#0f172a,#1e293b);
+}
+
+.hero h2{
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  color:#cbd5e1;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:10px 20px;
+  background:#38bdf8;
+  color:black;
+  text-decoration:none;
+  border-radius:5px;
+}
+
+section{
+  padding:50px 20px;
+  max-width:1000px;
+  margin:auto;
+}
+
+h2.section-title{
+  text-align:center;
+  margin-bottom:30px;
+  color:#38bdf8;
+}
+
+.about, .services, .projects{
+  display:grid;
+  gap:20px;
+}
+
+.card{
+  background:#1e293b;
+  padding:20px;
+  border-radius:10px;
+}
+
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#111827;
+  margin-top:40px;
+}
+
+  </style>
+</head>
+<body><header>
+  <h1>Fame Jr Dev</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header><section class="hero" id="home">
+  <h2>Hi, I'm a Web Developer</h2>
+  <p>I build modern websites for businesses, schools, and startups.</p>
+  <a href="#contact" class="btn">Hire Me</a>
+</section><section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="card">
+    <p>I am a front-end web developer passionate about building clean, responsive and modern websites using HTML, CSS, and JavaScript. I help businesses grow online through digital solutions.</p>
+  </div>
+</section><section id="services">
+  <h2 class="section-title">Services</h2>
+  <div class="services">
+    <div class="card">Business Websites</div>
+    <div class="card">School Management Systems</div>
+    <div class="card">Landing Pages</div>
+    <div class="card">Website Redesign</div>
+  </div>
+</section><section id="projects">
+  <h2 class="section-title">Projects</h2>
+  <div class="projects-grid">
+    <div class="card">SM Electricals Website</div>
+    <div class="card">School Portal Demo</div>
+    <div class="card">Portfolio Website</div>
+  </div>
+</section><section id="contact">
+  <h2 class="section-title">Contact Me</h2>
+  <div class="card">
+    <p>Email: famejr58@email.com</p>
+    <p>WhatsApp: +233 556118341</p>
+  </div>
+</section><footer>
+  <p>© 2026 Fame Jr Dev. All rights reserved.</p>
+</footer></body>
+</html>
